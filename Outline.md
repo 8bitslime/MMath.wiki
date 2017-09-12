@@ -1,7 +1,6 @@
 # MMath outline
 
-This document serves as an outline for the upcoming complete documentation.  
-The information here is not guaranteed to be up to date, but it may still be helpful.
+**The information here is not guaranteed to be up to date**, but it may still be helpful.
 
 ###### Basic types:
 - [Scalars](#scalars)
@@ -15,7 +14,7 @@ The information here is not guaranteed to be up to date, but it may still be hel
 ## Scalars
 
 ###### Typedef:
-> |          | default | `MMATH_DOUBLE` |
+> |          | Default | `MMATH_DOUBLE` |
 > |:--------:|:-------:|:---------------:|
 > | **Type** | float   | double          |
 > | **Size** | 4 bytes | 8 bytes         |
